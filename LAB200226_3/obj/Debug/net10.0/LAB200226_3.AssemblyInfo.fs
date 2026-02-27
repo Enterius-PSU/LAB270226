@@ -10,7 +10,7 @@ open System.Reflection
 [<assembly: System.Reflection.AssemblyCompanyAttribute("LAB200226_3")>]
 [<assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")>]
 [<assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")>]
-[<assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")>]
+[<assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ee9e6ed810d76bb3c2a92f0496bbcf89b5b961a8")>]
 [<assembly: System.Reflection.AssemblyProductAttribute("LAB200226_3")>]
 [<assembly: System.Reflection.AssemblyTitleAttribute("LAB200226_3")>]
 [<assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")>]

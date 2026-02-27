@@ -5,44 +5,31 @@ open System
 
 // Функция вывода элементов списка
 let printList list =
-    printf "Список: "
-    for number in list do
-        printf "%i " number
+    printf "Список: %A" list
+    
 
 // Функция рекурсивного создания списка (с конечным числом элементов)
 let rec createList oldList count =
-    // Пока число элементов не закончится:
     if count > 0 then
 
-        // Запрашиваем элемент списка у пользователя
         printf "Введите элемент списка: "
         let element = abs(int(Console.ReadLine()))
 
-        // Создаем новый список, который будет состоять из старого списка и заданного элемента
         let newList =  oldList @ [element]
 
-        // Продолжаем создавать элементы, уменьшаем число элементов на 1
         createList newList (count - 1)
     else
-        // Элементы закончились, выводим полученный список
         oldList
 
 
 [<EntryPoint>]
 let main args = 
 
-    // Запрашиваем количество элементов списка у пользователя
     printf "Введите количество элементов списка: "
     let count = int(Console.ReadLine())
-
-    // Создаем список с заданным количеством элементов
     let list = createList [] count
 
-    // Выводим список
     printList list
 
-    // Ждем нажатия любой клавиши (чтобы можно было посмотреть результат до закрытия программы)
     System.Console.ReadKey() |> ignore
-
-    // Возвращаем код выхода из функции
     0
