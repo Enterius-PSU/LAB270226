@@ -40,12 +40,7 @@ Cформировать список из модулей вводимых чис
 ### Тестирование
 
 
-
-!\[Тест - Ввод и вывод модулей чисел от пользователя](Tests/TSK1.png)
-
-
-
-
+<img width="488" height="207" alt="TSK1" src="https://github.com/user-attachments/assets/f388dcaa-5d7c-49ab-b481-0462d056a278" />
 
 # Задание 2
 
@@ -83,15 +78,9 @@ Cформировать список из модулей вводимых чис
 
 ### Тестирование
 
-
-
-!\[Тест 1 - Факториал 0](Tests/TSK2\_F0.png)
-
-!\[Тест 2 - Факториал 5](Tests/TSK2\_F5.png)
-
-!\[Тест 3 - Факториал -5](Tests/TSK2\_F-5.png)
-
-
+<img width="677" height="152" alt="TSK2_F0" src="https://github.com/user-attachments/assets/5d0e8fc4-ddb5-4c45-aaec-3d98dec8b353" />
+<img width="711" height="160" alt="TSK2_F5" src="https://github.com/user-attachments/assets/350eaa92-604a-46cc-a2a3-63320519f614" />
+<img width="665" height="105" alt="TSK2_F-5" src="https://github.com/user-attachments/assets/2922a27c-07b7-4594-919f-4b0f4b074c16" />
 
 # Задание 3
 
@@ -164,8 +153,4 @@ Cформировать список из модулей вводимых чис
 
 
 ### Тестирование
-
-
-
-!\[Общий тест функций](Tests/TSK3.png)
-
+<img width="823" height="676" alt="TSK3" src="https://github.com/user-attachments/assets/77249fcd-72d6-4cbd-92c4-54701be4fe2c" />
