@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="LAB200226_3">
+    <resource name="FSharpSignatureData.LAB200226_3" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.LAB200226_3" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.LAB200226_3" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.LAB200226_3" action="remove"></resource>
+    <resource name="FSharpOptimizationData.LAB200226_3" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.LAB200226_3" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.LAB200226_3" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.LAB200226_3" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.LAB200226_3" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.LAB200226_3" action="remove"></resource>
+  </assembly>
+</linker>
